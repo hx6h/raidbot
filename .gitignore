@@ -1,0 +1,10 @@
+.vscode
+.idea
+
+.venv
+uv.lock
+
+__**
+
+token.json
+assets/crash.gif
