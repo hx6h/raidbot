@@ -9,7 +9,7 @@ class Info(commands.Cog):
 
     @commands.command()
     async def ci(self,ctx):
-        ICON = "assets/pfp.jpg"
+        ICON = "assets/pfp.webp"
         try:
             await ctx.message.delete()
         except:

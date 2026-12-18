@@ -82,8 +82,8 @@ class Spam(commands.Cog):
                 print(f"no permission to delete emoji: {emoji.name}")
             except Exception as e:
                 print(f"error deleting emoji {emoji.name}: {e}")
-        if os.path.exists("assets/pfp.jpg"):
-            with open("assets/pfp.jpg", 'rb') as f:
+        if os.path.exists("assets/pfp.webp"):
+            with open("assets/pfp.webp", 'rb') as f:
                 emoji_data = f.read()
 
                 for i in range(50):
